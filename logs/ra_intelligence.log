@@ -1,0 +1,316 @@
+2026-11-28 22:35:32 | INFO | ra_intelligence | Execution started | Date: 2026-11-25 | Pipeline: True
+2026-11-28 22:35:32 | INFO | ra_intelligence | AAA ingestion: ALREADY_IMPORTED
+2026-11-28 22:35:32 | INFO | ra_intelligence | Billing ingestion: ALREADY_IMPORTED
+2026-11-28 22:35:32 | INFO | ra_intelligence | Control completed | Run ID: 6 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:35:32 | INFO | ra_intelligence | Execution completed successfully
+2026-11-28 22:37:39 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:39 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 48bbc1f4d457bbcc32a0e0f0018ef16e0073005185911405434e674b27f2f81c
+2026-11-28 22:37:39 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:39 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:37:39 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 3
+2026-11-28 22:37:39 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:37:39 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: 173ff83d4f398518f7bd80b4e9c4bf9cf4d8f6655ffba36514fe16fba10552ad
+2026-11-28 22:37:39 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:39 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:37:39 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 3
+2026-11-28 22:37:40 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:40 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:37:40 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:40 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:37:40 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:37:40 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:37:40 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:37:40 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:40 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:37:40 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 1
+2026-11-28 22:37:40 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:40 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:37:40 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:40 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:40 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:37:40 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:37:40 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:40 | WARNING | ra_intelligence | Duplicate import prevented | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:41 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 7b708d9a71870cf5542c3189b814c9ff1f64fb85c984cfdfbf74984424c383b0
+2026-11-28 22:37:41 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 2 | Accepted: 2 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:41 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 2
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:41 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 7b708d9a71870cf5542c3189b814c9ff1f64fb85c984cfdfbf74984424c383b0
+2026-11-28 22:37:41 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 2 | Accepted: 2 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:41 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:41 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:37:41 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:41 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:41 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eb12691e742fae7a4845d119e01edf8cbfd6d7d3c12b483fd3f69e4230e78d62
+2026-11-28 22:37:41 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:41 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:41 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: efc12c0c4e881de323663116c73596f054daec0c4557a275d06a58e75f2eafe9
+2026-11-28 22:37:41 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 4 | Accepted: 2 | Rejected: 2 | Duplicates: 1
+2026-11-28 22:37:41 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:37:41 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 2
+2026-11-28 22:37:42 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:37:42 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: cf7a73e6a21530b41972530ba31e9ae4f2afffa36d89bb035eea9bc87cbc1c17
+2026-11-28 22:37:42 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:42 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:37:42 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 1
+2026-11-28 22:37:56 | INFO | ra_intelligence | Execution started | Date: 2026-11-25 | Pipeline: True
+2026-11-28 22:37:56 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:56 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 52c23198c8778d3114938c93d22964e56a7d919095ae748d0fc60c64df0c8727
+2026-11-28 22:37:56 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:56 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:37:56 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:37:56 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: 1ccc100d50a5213736ab9f43836fabea6d435392ca70fc4a7ceca65911459598
+2026-11-28 22:37:56 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:37:56 | WARNING | ra_intelligence | Duplicate import prevented | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:37:56 | INFO | ra_intelligence | AAA ingestion: ALREADY_IMPORTED
+2026-11-28 22:37:56 | INFO | ra_intelligence | Billing ingestion: ALREADY_IMPORTED
+2026-11-28 22:37:56 | INFO | ra_intelligence | Control completed | Run ID: 7 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:37:56 | INFO | ra_intelligence | Execution completed successfully
+2026-11-28 22:41:03 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:03 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 48bbc1f4d457bbcc32a0e0f0018ef16e0073005185911405434e674b27f2f81c
+2026-11-28 22:41:03 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:03 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:41:03 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 3
+2026-11-28 22:41:03 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:41:03 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: 173ff83d4f398518f7bd80b4e9c4bf9cf4d8f6655ffba36514fe16fba10552ad
+2026-11-28 22:41:03 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:03 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:41:03 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 3
+2026-11-28 22:41:03 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:41:03 | INFO | ra_intelligence | Control run created | Run ID: 1
+2026-11-28 22:41:03 | INFO | ra_intelligence | Data comparison completed | Run ID: 1 | Services: 4
+2026-11-28 22:41:03 | INFO | ra_intelligence | Classification completed | Run ID: 1 | Statuses: {'CONFORM': 1, 'VOLUME_MISMATCH': 1, 'BILLING_ABSENT': 1, 'AAA_ABSENT': 1} | Severities: {'NONE': 1, 'MEDIUM': 1, 'CRITICAL': 2}
+2026-11-28 22:41:03 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 1 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:41:04 | INFO | ra_intelligence | Control run created | Run ID: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data comparison completed | Run ID: 1 | Services: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Classification completed | Run ID: 1 | Statuses: {'CONFORM': 1} | Severities: {'NONE': 1}
+2026-11-28 22:41:04 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 1 | Total: 1 | Conform: 1 | Anomalies: 0
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | WARNING | ra_intelligence | Duplicate import prevented | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:41:04 | INFO | ra_intelligence | Control run created | Run ID: 2
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data comparison completed | Run ID: 2 | Services: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Classification completed | Run ID: 2 | Statuses: {'CONFORM': 1} | Severities: {'NONE': 1}
+2026-11-28 22:41:04 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 2 | Total: 1 | Conform: 1 | Anomalies: 0
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 7b708d9a71870cf5542c3189b814c9ff1f64fb85c984cfdfbf74984424c383b0
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 2 | Accepted: 2 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 2
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 7b708d9a71870cf5542c3189b814c9ff1f64fb85c984cfdfbf74984424c383b0
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 2 | Accepted: 2 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eb12691e742fae7a4845d119e01edf8cbfd6d7d3c12b483fd3f69e4230e78d62
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:04 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:04 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: efc12c0c4e881de323663116c73596f054daec0c4557a275d06a58e75f2eafe9
+2026-11-28 22:41:04 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 4 | Accepted: 2 | Rejected: 2 | Duplicates: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:41:04 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 2
+2026-11-28 22:41:05 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:41:05 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: cf7a73e6a21530b41972530ba31e9ae4f2afffa36d89bb035eea9bc87cbc1c17
+2026-11-28 22:41:05 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:05 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:41:05 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 1
+2026-11-28 22:41:05 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:41:05 | INFO | ra_intelligence | Control run created | Run ID: 1
+2026-11-28 22:41:05 | INFO | ra_intelligence | Data comparison completed | Run ID: 1 | Services: 4
+2026-11-28 22:41:05 | INFO | ra_intelligence | Classification completed | Run ID: 1 | Statuses: {'CONFORM': 1, 'VOLUME_MISMATCH': 1, 'BILLING_ABSENT': 1, 'AAA_ABSENT': 1} | Severities: {'NONE': 1, 'MEDIUM': 1, 'CRITICAL': 2}
+2026-11-28 22:41:05 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 1 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:41:17 | INFO | ra_intelligence | Execution started | Date: 2026-11-25 | Pipeline: True
+2026-11-28 22:41:17 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:17 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 52c23198c8778d3114938c93d22964e56a7d919095ae748d0fc60c64df0c8727
+2026-11-28 22:41:17 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:17 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:41:17 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:41:17 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: 1ccc100d50a5213736ab9f43836fabea6d435392ca70fc4a7ceca65911459598
+2026-11-28 22:41:17 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:41:17 | WARNING | ra_intelligence | Duplicate import prevented | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:41:17 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:41:17 | INFO | ra_intelligence | Control run created | Run ID: 8
+2026-11-28 22:41:17 | INFO | ra_intelligence | Data comparison completed | Run ID: 8 | Services: 4
+2026-11-28 22:41:17 | INFO | ra_intelligence | Classification completed | Run ID: 8 | Statuses: {'CONFORM': 1, 'VOLUME_MISMATCH': 1, 'BILLING_ABSENT': 1, 'AAA_ABSENT': 1} | Severities: {'NONE': 1, 'LOW': 1, 'CRITICAL': 2}
+2026-11-28 22:41:17 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 8 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:41:17 | INFO | ra_intelligence | AAA ingestion: ALREADY_IMPORTED
+2026-11-28 22:41:17 | INFO | ra_intelligence | Billing ingestion: ALREADY_IMPORTED
+2026-11-28 22:41:17 | INFO | ra_intelligence | Control completed | Run ID: 8 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:41:17 | INFO | ra_intelligence | Execution completed successfully
+2026-11-28 22:43:42 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:42 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 48bbc1f4d457bbcc32a0e0f0018ef16e0073005185911405434e674b27f2f81c
+2026-11-28 22:43:42 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:42 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:43:42 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 3
+2026-11-28 22:43:42 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:43:42 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: 173ff83d4f398518f7bd80b4e9c4bf9cf4d8f6655ffba36514fe16fba10552ad
+2026-11-28 22:43:42 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 3 | Accepted: 3 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:42 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:43:42 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 3
+2026-11-28 22:43:42 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:43:42 | INFO | ra_intelligence | Control run created | Run ID: 1
+2026-11-28 22:43:42 | INFO | ra_intelligence | Data comparison completed | Run ID: 1 | Services: 4
+2026-11-28 22:43:42 | INFO | ra_intelligence | Classification completed | Run ID: 1 | Statuses: {'CONFORM': 1, 'VOLUME_MISMATCH': 1, 'BILLING_ABSENT': 1, 'AAA_ABSENT': 1} | Severities: {'NONE': 1, 'MEDIUM': 1, 'CRITICAL': 2}
+2026-11-28 22:43:42 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 1 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:43:42 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:42 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:43:42 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:42 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:43:42 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:43:42 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:43:42 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:43:43 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:43 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:43:43 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 1
+2026-11-28 22:43:43 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:43:43 | INFO | ra_intelligence | Control run created | Run ID: 1
+2026-11-28 22:43:43 | INFO | ra_intelligence | Data comparison completed | Run ID: 1 | Services: 1
+2026-11-28 22:43:43 | INFO | ra_intelligence | Classification completed | Run ID: 1 | Statuses: {'CONFORM': 1} | Severities: {'NONE': 1}
+2026-11-28 22:43:43 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 1 | Total: 1 | Conform: 1 | Anomalies: 0
+2026-11-28 22:43:43 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:43 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:43:43 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:43 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:43 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:43:43 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:43:43 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:43 | WARNING | ra_intelligence | Duplicate import prevented | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:43:43 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:43:43 | INFO | ra_intelligence | Control run created | Run ID: 2
+2026-11-28 22:43:43 | INFO | ra_intelligence | Data comparison completed | Run ID: 2 | Services: 1
+2026-11-28 22:43:43 | INFO | ra_intelligence | Classification completed | Run ID: 2 | Statuses: {'CONFORM': 1} | Severities: {'NONE': 1}
+2026-11-28 22:43:43 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 2 | Total: 1 | Conform: 1 | Anomalies: 0
+2026-11-28 22:43:44 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:44 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 7b708d9a71870cf5542c3189b814c9ff1f64fb85c984cfdfbf74984424c383b0
+2026-11-28 22:43:44 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 2 | Accepted: 2 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:44 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:43:44 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 2
+2026-11-28 22:43:44 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:44 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: 7b708d9a71870cf5542c3189b814c9ff1f64fb85c984cfdfbf74984424c383b0
+2026-11-28 22:43:45 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 2 | Accepted: 2 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:45 | WARNING | ra_intelligence | Duplicate import prevented | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:45 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:45 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eee50a14d6adf902ad047c57854ef77027459ea21792f52f0f27098d1d7d9936
+2026-11-28 22:43:45 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:45 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:43:45 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:43:45 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:45 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: eb12691e742fae7a4845d119e01edf8cbfd6d7d3c12b483fd3f69e4230e78d62
+2026-11-28 22:43:45 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:45 | INFO | ra_intelligence | File registration created | Registration ID: 2
+2026-11-28 22:43:45 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 1
+2026-11-28 22:43:46 | INFO | ra_intelligence | Ingestion started | Source: AAA | File: aaa_usage.csv
+2026-11-28 22:43:46 | INFO | ra_intelligence | File identified | Source: AAA | SHA256: efc12c0c4e881de323663116c73596f054daec0c4557a275d06a58e75f2eafe9
+2026-11-28 22:43:46 | INFO | ra_intelligence | Data preparation completed | Source: AAA | Total: 4 | Accepted: 2 | Rejected: 2 | Duplicates: 1
+2026-11-28 22:43:46 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:43:46 | INFO | ra_intelligence | Ingestion completed | Source: AAA | Inserted: 2
+2026-11-28 22:43:46 | INFO | ra_intelligence | Ingestion started | Source: BILLING | File: billing_usage.csv
+2026-11-28 22:43:46 | INFO | ra_intelligence | File identified | Source: BILLING | SHA256: cf7a73e6a21530b41972530ba31e9ae4f2afffa36d89bb035eea9bc87cbc1c17
+2026-11-28 22:43:46 | INFO | ra_intelligence | Data preparation completed | Source: BILLING | Total: 1 | Accepted: 1 | Rejected: 0 | Duplicates: 0
+2026-11-28 22:43:46 | INFO | ra_intelligence | File registration created | Registration ID: 1
+2026-11-28 22:43:46 | INFO | ra_intelligence | Ingestion completed | Source: BILLING | Inserted: 1
+2026-11-28 22:43:47 | INFO | ra_intelligence | AAA_BILLING control started | Date: 2026-11-25 | Tolerance: 1 MB
+2026-11-28 22:43:47 | INFO | ra_intelligence | Control run created | Run ID: 1
+2026-11-28 22:43:47 | INFO | ra_intelligence | Data comparison completed | Run ID: 1 | Services: 4
+2026-11-28 22:43:47 | INFO | ra_intelligence | Classification completed | Run ID: 1 | Statuses: {'CONFORM': 1, 'VOLUME_MISMATCH': 1, 'BILLING_ABSENT': 1, 'AAA_ABSENT': 1} | Severities: {'NONE': 1, 'MEDIUM': 1, 'CRITICAL': 2}
+2026-11-28 22:43:47 | INFO | ra_intelligence | AAA_BILLING control completed | Run ID: 1 | Total: 4 | Conform: 1 | Anomalies: 3
+2026-11-28 22:43:47 | INFO | ra_intelligence | Monitoring history requested | Execution date: 2026-11-25
+2026-11-28 22:43:47 | INFO | ra_intelligence | Monitoring history retrieved | Records: 1
+2026-11-28 22:43:48 | INFO | ra_intelligence | Anomaly consultation requested | Run ID: 1 | Severity: MEDIUM
+2026-11-28 22:43:48 | INFO | ra_intelligence | Anomalies retrieved | Run ID: 1 | Severity: MEDIUM | Count: 1
+2026-11-28 22:43:48 | INFO | ra_intelligence | Control summary requested | Run ID: 1
+2026-11-28 22:43:48 | INFO | ra_intelligence | Control summary retrieved | Run ID: 1 | Total: 3 | Anomalies: 2 | Critical: 1
+2026-11-28 22:46:36 | INFO | ra_intelligence | Anomaly consultation requested | Run ID: 3 | Severity: ALL
+2026-11-28 22:46:37 | INFO | ra_intelligence | Anomalies retrieved | Run ID: 3 | Severity: ALL | Count: 3
+2026-11-28 22:47:04 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-11-28 22:47:04 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-11-28 22:48:00 | INFO | ra_intelligence | Monitoring history requested | Execution date: 2026-11-25
+2026-11-28 22:48:00 | INFO | ra_intelligence | Monitoring history retrieved | Records: 8
+2026-11-28 22:48:41 | INFO | ra_intelligence | Control summary requested | Run ID: 3
+2026-11-28 22:48:41 | INFO | ra_intelligence | Control summary retrieved | Run ID: 3 | Total: 4 | Anomalies: 3 | Critical: 2
