@@ -7,11 +7,22 @@ from src.services.monitoring_service import (
     get_run_anomalies,
     get_run_summary
 )
+from fastapi.middleware.cors import CORSMiddleware
 
 app = FastAPI(
     title="RA Intelligence API",
     description="API de supervision des contrôles Revenue Assurance",
     version="1.0.0"
+)
+
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=[
+        "http://localhost:3000",
+    ],
+    allow_credentials=True,
+    allow_methods=["*"],
+    allow_headers=["*"],
 )
 
 

@@ -314,3 +314,2183 @@ LINE 13:         WHERE ($1 IS NULL
 2026-11-28 22:48:00 | INFO | ra_intelligence | Monitoring history retrieved | Records: 8
 2026-11-28 22:48:41 | INFO | ra_intelligence | Control summary requested | Run ID: 3
 2026-11-28 22:48:41 | INFO | ra_intelligence | Control summary retrieved | Run ID: 3 | Total: 4 | Anomalies: 3 | Critical: 2
+2026-12-13 00:15:03 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 00:15:03 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 00:15:40 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 00:15:40 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 00:15:53 | INFO | ra_intelligence | Control summary requested | Run ID: 8
+2026-12-13 00:15:53 | INFO | ra_intelligence | Control summary retrieved | Run ID: 8 | Total: 4 | Anomalies: 3 | Critical: 2
+2026-12-13 00:16:01 | INFO | ra_intelligence | Anomaly consultation requested | Run ID: 8 | Severity: ALL
+2026-12-13 00:16:01 | INFO | ra_intelligence | Anomalies retrieved | Run ID: 8 | Severity: ALL | Count: 3
+2026-12-13 00:17:26 | INFO | ra_intelligence | Monitoring history requested | Execution date: 2026-11-10
+2026-12-13 00:17:26 | INFO | ra_intelligence | Monitoring history retrieved | Records: 0
+2026-12-13 00:18:59 | INFO | ra_intelligence | Monitoring history requested | Execution date: 2026-11-25
+2026-12-13 00:18:59 | INFO | ra_intelligence | Monitoring history retrieved | Records: 8
+2026-12-13 15:43:49 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:43:49 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:44:41 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:44:41 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:44:47 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:44:47 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:45:26 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:45:26 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:45:33 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:45:33 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:48:08 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:48:08 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:48:08 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:48:08 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:48:27 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:48:27 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:48:28 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:48:28 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:48:28 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:48:28 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:49:32 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:49:32 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:49:34 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:49:34 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:49:34 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:49:34 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:06 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:06 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:07 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:07 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:07 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:07 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:14 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:14 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:15 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:15 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:15 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:15 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:49 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:49 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:50 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:50 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:52:50 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:52:50 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:54:36 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:54:37 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:54:39 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:54:39 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:56:11 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:56:11 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:56:11 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:56:11 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 15:56:11 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 15:56:11 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:00:31 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:00:31 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:00:31 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:00:31 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:00:31 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:00:32 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:00:36 | INFO | ra_intelligence | Monitoring history requested | Execution date: 2026-11-25
+2026-12-13 16:00:36 | INFO | ra_intelligence | Monitoring history retrieved | Records: 8
+2026-12-13 16:00:44 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:00:44 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:00:45 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:00:45 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:00:45 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:00:45 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:00:54 | INFO | ra_intelligence | Monitoring history requested | Execution date: 2026-11-25
+2026-12-13 16:00:54 | INFO | ra_intelligence | Monitoring history retrieved | Records: 8
+2026-12-13 16:02:30 | INFO | ra_intelligence | Control summary requested | Run ID: 8
+2026-12-13 16:02:30 | INFO | ra_intelligence | Control summary retrieved | Run ID: 8 | Total: 4 | Anomalies: 3 | Critical: 2
+2026-12-13 16:08:45 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:08:45 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:08:46 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:08:46 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-12-13 16:08:47 | INFO | ra_intelligence | Monitoring history requested | Execution date: None
+2026-12-13 16:08:47 | ERROR | ra_intelligence | Failed to retrieve control history | Date: None
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+psycopg.errors.AmbiguousParameter: n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\src\services\monitoring_service.py", line 35, in get_control_runs
+    rows = connection.execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1464, in execute
+    return meth(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\sql\elements.py", line 526, in _execute_on_connection
+    return connection._execute_clauseelement(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1686, in _execute_clauseelement
+    ret = self._execute_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1891, in _execute_context
+    return self._exec_single_context(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2019, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2381, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2000, in _exec_single_context
+    self.dialect.do_execute(
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 964, in do_execute
+    cursor.execute(statement, parameters)
+  File "C:\Users\ibra\Desktop\dataLab\RA-Intelligence\.venv\lib\site-packages\psycopg\cursor.py", line 117, in execute
+    raise ex.with_traceback(None)
+sqlalchemy.exc.ProgrammingError: (psycopg.errors.AmbiguousParameter) n'a pas pu déterminer le type de données du paramètre $1
+LINE 13:         WHERE ($1 IS NULL
+                        ^
+[SQL: 
+        SELECT
+            id,
+            control_code,
+            execution_date,
+            status,
+            total_records,
+            conform_records,
+            anomaly_records,
+            started_at,
+            finished_at
+        FROM ra_intelligence.ra_control_run
+        WHERE (%(execution_date)s IS NULL
+               OR execution_date = %(execution_date)s)
+        ORDER BY started_at DESC
+    ]
+[parameters: {'execution_date': None}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
